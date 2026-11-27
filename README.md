@@ -10,7 +10,7 @@ Muchos estudiantes gestionan sus pendientes, horarios y anotaciones de clase en 
 - Redactar y clasificar **apuntes** por cada curso.
 
 ##  Arquitectura y tecnologías
-El proyecto está construido con código puro y limpio (**~90% HTML5/CSS3 y ~10% JavaScript Vanilla**), sin dependencias externas ni frameworks:
+El proyecto está construido con código puro y limpio, sin dependencias externas ni frameworks:
 
 - **HTML5 semántico:** Uso de etiquetas estructurales (`<header>`, `<nav>`, `<main>`, `<aside>`, `<section>`, `<footer>`), formularios accesibles con validación nativa (`input`, `select`, `radio`, `checkbox`) y plantillas reutilizables (`<template>`).
 - **CSS3 modular (2 hojas de estilo):**
