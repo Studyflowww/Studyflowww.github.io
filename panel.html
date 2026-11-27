@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyFlow | Panel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos_p.css">
+  <link rel="icon" type="image/png" href="iconos/imagenlogo.png">
+  <script src="js/app.js" defer></script>
+</head>
+<body class="panel">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<aside class="lateral">
+  <div class="lateral-cabecera">
+    <div class="logo"><img src="iconos/imagenlogo-2.png" alt="" width="42" height="42"><span>StudyFlow</span></div>
+    <button id="boton-menu" class="hamburguesa" type="button" aria-controls="navegacion" aria-expanded="false" aria-label="Abrir menu">
+      <span class="lineas" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span id="texto-menu">Menu</span> 
+    </button>
+  </div>
+  <nav id="navegacion" aria-label="Navegación del panel"><ul>
+      <li><a href="#inicio">Inicio</a></li><li><a href="#cursos">Cursos</a></li><li><a href="#tareas">Tareas</a></li><li><a href="#calendario">Calendarios</a></li><li><a href="#apuntes">Apuntes</a></li>
+      <li><a href="index.html" id="cerrar-sesion">Cerrar sesión</a></li>
+  </ul></nav>
+</aside>
+<main id="contenido" class="principal">
+  <section id="inicio" aria-labelledby="saludo"><h1 id="saludo">Hola</h1><div class="banner"><img src="iconos/banner.jpg" alt="Estudiantes trabajando en clase"></div></section>
+
+
+  <section id="cursos" aria-labelledby="titulo-cursos"><h2 id="titulo-cursos">Tus cursos</h2>
+    <div id="lista-cursos" class="cursos"><p class="vacio">No hay cursos</p> </div>
+    <template id="tpl-curso">
+      <div class="curso">
+        <div class="icono-curso"></div><p></p></div>
+    </template>
+    <form id="form-curso" class="formulario"><input type="text" id="curso-nombre" placeholder="Nombre del curso" aria-label="Nombre del curso" required><button type="submit">Agregar curso</button></form>
+  </section>
+
+  <section id="tareas" aria-labelledby="titulo-tareas"><h2 id="titulo-tareas">Tareas pendientes</h2>
+    <div id="lista-tareas">
+      <p class="vacio">No hay tareas</p> 
+    </div>
+    <template id="tpl-tarea">
+      <div class="tarea"><button class="circulo" type="button"></button>
+        <div class="texto-tarea"><p class="nombre-tarea"></p>
+          <p class="curso-tarea"></p>
+        </div>
+        <span class="fecha-tarea"></span>
+      </div>
+    </template>
+    <form id="form-tarea" class="formulario">
+      <input type="text" id="tarea-nombre" placeholder="Nombre de la tarea" aria-label="Nombre de la tarea" required>
+        <select id="tarea-curso" aria-label="Curso de la tarea"></select>
+        <input type="date" id="tarea-fecha" aria-label="Fecha de entrega" required>
+        <button type="submit">Agregar tarea</button></form>
+  </section>
+          
+  <section id="calendario" aria-labelledby="titulo-calendario"><h2 id="titulo-calendario">Calendario</h2>
+    <div id="calendario-mes" class="calendario">
+      <div class="cab-dia">Lun</div><div class="cab-dia">Mar</div><div class="cab-dia">Mie</div><div class="cab-dia">Jue</div><div class="cab-dia">Vie</div><div class="cab-dia">Sab</div><div class="cab-dia">Dom</div>
+    </div>
+    <template id="tpl-dia">
+      <div class="dia"><span class="num-dia"></span></div>
+    </template>
+  </section>
+  
+  <section id="apuntes" aria-labelledby="titulo-apuntes"><h2 id="titulo-apuntes">Apuntes</h2>
+    <div id="lista-apuntes">
+      <p class="vacio">No hay apuntes</p>
+    </div>
+    <template id="tpl-apunte">
+      <div class="apunte"><p class="curso-tarea"></p><p class="texto-apunte"></p></div>
+    </template>
+    <form id="form-apunte" class="formulario"><select id="apunte-curso" aria-label="Curso del apunte"></select><textarea id="apunte-texto" rows="3" placeholder="Escribe tu apunte" aria-label="Texto del apunte" required></textarea><button type="submit">Guardar apunte</button></form></section>
+  </section>
+</main>
+</body>
+</html>

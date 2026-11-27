@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyFlow | Menú</title>
+    <link rel="stylesheet" href="css/estilos_ir.css">
+  
+  <link rel="icon" type="image/png" href="iconos/imagenlogo.png">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor barra">
+    <a class="marca" href="index.html" aria-label="StudyFlow, ir al inicio"><img src="iconos/imagenlogo.png" alt="" width="42" height="42">StudyFlow</a>
+    <button id="boton-menu" class="hamburguesa" type="button" aria-controls="navegacion" aria-expanded="false" aria-label="Abrir menú"><span class="lineas" aria-hidden="true"><span></span><span></span><span></span></span><span id="texto-menu">Menú</span></button>
+    <nav id="navegacion" class="navegacion" aria-label="Navegación principal">
+      <ul class="menu">
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <li><a href="index.html#nosotros">Nosotros</a></li>
+        <li><details id="resolver" class="desplegable"><summary>Opciones</summary>
+          <ul class="submenu">
+            <li><a href="index.html#galeria">Ver todo</a></li>
+            <li><a href="index.html#fila-superior">Fila superior</a></li>
+            <li><a href="index.html#fila-inferior">Fila inferior</a></li>
+          </ul></details></li>
+        <li><a href="index.html#acceso">Acceso</a></li>
+        <li><a href="recursos.html">Video y guía</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+  <section class="presentacion" id="inicio" aria-labelledby="titulo">
+    <div class="contenedor"><p class="etiqueta">CONOCE NUESTRO PROYECTO</p>
+      <h1 id="titulo">La mejor herramienta para el estudio organizado</h1>
+      <p>No vuelvas a dejar de lado ninguna responsabilidad</p>
+      <a class="boton" id="boton-empezar" href="#acceso">Empezar ahora</a>
+      <a class="enlace" href="recursos.html">Conocer cómo funciona</a>
+    </div>
+  </section>
+  <section class="seccion" id="nosotros">
+    <div class="contenedor"><p class="etiqueta">SOBRE NOSOTROS</p>
+      <h2>Apoyo de todas las formas</h2>
+      <p>Somos un equipo el busca diferentes y problemas y los ataca de la mejor manera posible</p>
+    </div>
+  </section>
+  <section class="seccion fondo-suave" id="galeria"><div class="contenedor">
+    <p class="etiqueta">NUESTROS TRABAJOS</p>
+    <h2>Galería de opcioness</h2>
+    <p class="introduccion">4 proyectos, distintas formas de ayudar.</p>
+    <div class="fila-galeria" id="fila-superior">
+      <div class="tarjeta"><img src="iconos/imagen-1.png" alt="Ilustración de paisaje de ejemplo 1" width="600" height="400" loading="lazy"><div class="texto-tarjeta"><h3>Tareas</h3><p>Anota las tareas pendientes.</p></div></div>
+      <div class="tarjeta"><img src="iconos/imagen-2.png" alt="Ilustración de paisaje de ejemplo 2" width="600" height="400" loading="lazy"><div class="texto-tarjeta"><h3>Cursos</h3><p>Describe cada curso tuyo y agrega su material.</p></div></div>
+    </div>
+    <div class="fila-galeria" id="fila-inferior">
+      <div class="tarjeta"><img src="iconos/imagen-3.png" alt="Ilustración de paisaje de ejemplo 4" width="600" height="400" loading="lazy"><div class="texto-tarjeta"><h3>Calendario</h3><p>Apunta cada fecha importante de tu ciclo académico</p></div></div>
+      <div class="tarjeta"><img src="iconos/imagen-4.png" alt="Ilustración de paisaje de ejemplo 5" width="600" height="400" loading="lazy"><div class="texto-tarjeta"><h3>Apuntes</h3><p>Registra manualmente cada anotación propia de tus cursos</p></div></div>
+    </div>
+  </div></section>
+
+  <section class="acceso" id="acceso" aria-labelledby="titulo-acceso"><div class="contenedor acceso-contenedor">
+    <div class="acceso-texto">
+      <h2 id="titulo-acceso">Accede a nuestros servicios</h2>
+      <p>Completa tus datos personales y dispón de nuestro catálogo de opciones para tus necesidades</p>
+    </div>
+    <form id="form-registro" class="formulario-registro" action="panel.html" method="get">
+      <div class="campo"><label for="registro-nombre">Nombre</label><input type="text" id="registro-nombre" maxlength="60" placeholder="Ejemplo: Ana" autocomplete="given-name" required></div>
+      <div class="campo"><label for="registro-apellido">Apellido</label><input type="text" id="registro-apellido" maxlength="60" placeholder="Ejemplo: Pérez" autocomplete="family-name" required></div>
+      <div class="campo"><label for="registro-correo">Correo</label><input type="email" id="registro-correo" placeholder="ana@example.com" autocomplete="email" required></div>
+      <div class="campo"><label for="registro-tipo">Tipo de estudiante (escolar, universitario, independiente)</label>
+        <select id="registro-tipo" required><option value="" disabled selected>Selecciona una categoría</option><option value="escolar">Escolar</option><option value="universitario">Universitario</option><option value="independiente">Independiente</option></select></div>
+      <div class="campo"><span class="etiqueta-campo">Modalidad preferida</span><div class="opciones-radio">
+        <label for="registro-p"><input type="radio" id="registro-p" name="modalidad" value="presencial" required>Presencial</label>
+        <label for="registro-v"><input type="radio" id="registro-v" name="modalidad" value="virtual" required>Virtual</label>
+      </div></div>
+      <div class="campo-check"><input type="checkbox" id="registro-datos" required><label for="registro-datos">Acepta el uso de sus datos personales</label></div>
+      <button type="submit" class="boton">Acceder</button>
+    </form>
+  </div></section>
+</main>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand"><img src="iconos/imagenlogo-2.png" alt="Logo" class="footer-logo"><p>StudyFlow</p><small>© 2025 Todos los derechos reservados</small></div>
+    <div class="footer-links"><h4>Legal</h4>
+      <a href="https://www.godaddy.com/resources/es/recursos/como-definir-los-terminos-y-condiciones-y-la-politica-de-privacidad-de-tu-tienda-online" target="_blank" rel="noopener noreferrer">Términos y Condiciones</a>
+      <a href="documentos/Ley29733.pdf" target="_blank" rel="noopener noreferrer">Protección de Datos</a></div>
+    <div class="footer-social"><h4>Síguenos</h4>
+      <nav aria-label="Redes sociales">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><img src="https://cdn-icons-png.flaticon.com/512/145/145802.png" alt="Facebook" class="social-icon"></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img src="iconos/instagram.png" alt="Instagram" class="social-icon"></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"><img src="https://cdn-icons-png.flaticon.com/512/145/145807.png" alt="LinkedIn" class="social-icon"></a>
+        <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer"><img src="https://cdn-icons-png.flaticon.com/512/145/145812.png" alt="Twitter" class="social-icon"></a>
+      </nav></div>
+  </div>
+</footer>
+</body>
+</html>

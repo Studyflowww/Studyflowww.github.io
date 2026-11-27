@@ -1,0 +1,95 @@
+@import url("https://fonts.googleapis.com/css2?family=Akaya+Kanadaka&family=Inspiration&display=swap");
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #0a0d0f; background: white; line-height: 1.65; }
+a { color: #4787a5; text-underline-offset: 4px; }
+img { display: block; max-width: 100%; height: auto; }
+.contenedor { width: 92%; max-width: 1120px; margin: 0 auto; }
+
+.cabecera { position: sticky; top: 0; z-index: 100; background: white; border-bottom: 1px solid #dfcbb7; box-shadow: 0 4px 18px #22335910; }
+.barra { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 0; }
+.marca { display: flex; align-items: center; gap: .6rem; color: #4787a5; text-decoration: none; font-size: 1.4rem; font-weight: bold; }
+
+.menu { display: flex; align-items: center; gap: .3rem; list-style: none; margin: 0; padding: 0; }
+.menu a, .menu summary { display: block; padding: .65rem .8rem; color: #2b393d; text-decoration: none; cursor: pointer; }
+.menu a:hover, .menu summary:hover { background: #cceef4; border-radius: .4rem; }
+
+.desplegable { position: relative; }
+.submenu { position: absolute; top: 100%; right: 0; width: 230px; padding: .5rem; margin: .3rem 0 0; list-style: none; background: white; border: 1px solid #dde5e8; border-radius: .5rem; box-shadow: 0 8px 20px #20334420; }
+
+.hamburguesa { display: none; align-items: center; gap: .65rem; min-height: 44px; padding: .55rem .8rem; border: 1px solid #3267da; border-radius: .45rem; background: #3267da; color: white; font: inherit; cursor: pointer; }
+.lineas { display: grid; gap: 4px; width: 22px; }
+.lineas span { display: block; height: 2px; background: white; }
+
+[hidden] { display: none !important; }
+
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #4787a5; outline-offset: 4px; }
+section[id], main[id] { scroll-margin-top: 110px; }
+
+.presentacion { padding: 85px 0; background-color: #eaf4f1; }
+.etiqueta { color: #458994; font-size: 12px; font-weight: bold; letter-spacing: 2px; }
+h1 { max-width: 740px; margin: 15px 0; font-size: 48px; line-height: 1.15; }
+h2 { margin: 8px 0 16px; font-size: 30px; line-height: 1.25; }
+.boton { display: inline-block; margin-top: 20px; padding: 13px 24px; border-radius: 6px; background-color: #3267da; color: #ffffff; font-weight: bold; text-decoration: none; }
+.boton:hover { background-color: #1e3c8f; }
+.seccion { padding: 60px 0; }
+.fondo-suave { background-color: #f5f7f8; }
+.introduccion { margin-bottom: 30px; }
+.fila-galeria { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 24px; }
+.tarjeta { overflow: hidden; background-color: #ffffff; border: 1px solid #dde5e8; border-radius: 10px; }
+.tarjeta img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.texto-tarjeta { padding: 20px; }
+.texto-tarjeta h3 { margin: 0 0 6px; }
+.texto-tarjeta p { margin: 0; color: #536574; }
+
+.footer { background-color: rgb(223, 245, 248); color: #000000; padding: 2rem 1rem; font-family: "Akaya Kanadaka", system-ui; font-weight: 400; font-style: normal; }
+.footer-container { display: flex; flex-direction: row; justify-content: space-between; flex-wrap: wrap; max-width: 1200px; margin: auto; gap: 2rem; }
+.footer-brand { flex: 1; min-width: 200px; }
+.footer-logo { width: 60px; height: auto; margin-bottom: 0.5rem; }
+.footer-links { flex: 1; min-width: 200px; font-family: "Inspiration", cursive; font-weight: 400; font-style: normal; }
+.footer-links a { display: block; color: #000000; text-decoration: none; margin: 0.3rem 0; }
+.footer-links a:hover { color: #fff; }
+.footer-social { flex: 1; min-width: 200px; }
+.social-icon { width: 32px; height: 32px; margin-right: 0.5rem; transition: transform 0.2s ease-in-out; }
+.social-icon:hover { transform: scale(1.2); }
+.acceso { padding: 60px 0; background-color: rgb(223, 245, 248); }
+.acceso-contenedor { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+.acceso-texto h2 { max-width: 280px; margin: 0 0 1rem; font-size: 1.7rem; font-weight: normal; }
+.acceso-texto p { max-width: 280px; margin: 0; font-size: .9rem; font-weight: bold; }
+.formulario-registro { width: 100%; max-width: 420px; justify-self: center; padding: 2rem; background: #ffffff; border: 1px solid #b8c4ca; border-radius: 14px; }
+.campo { margin-bottom: 1.1rem; }
+.campo label { display: block; margin-bottom: .4rem; }
+.campo input, .campo select { width: 100%; padding: .7rem .75rem; border: 1px solid #b8c4ca; border-radius: 6px; background: #ffffff; font: inherit; }
+.campo input:focus-visible, .campo select:focus-visible { outline: 3px solid #4787a5; outline-offset: 2px; }
+.campo-check { display: flex; align-items: flex-start; gap: .6rem; margin: 1.4rem 0 1rem; }
+.campo-check input { width: 20px; height: 20px; margin: .2rem 0 0; flex-shrink: 0; }
+.etiqueta-campo { display: block; margin-bottom: .4rem;}
+.opciones-radio {display: flex; gap: 1.5rem; margin-top: .3rem;}
+.opciones-radio label {display: flex; align-items: center; gap: .45rem; margin: 0; cursor: pointer}
+.opciones-radio input[type="radio"] {width: 20px; height: 20px; margin: 0; accent-color:#3267da; flex-shrink: 0;} 
+.formulario-registro .boton { width: 100%; margin-top: 0; border: 0; cursor: pointer; font: inherit; font-weight: bold; }
+
+@media (max-width: 700px) {
+  .acceso-contenedor { grid-template-columns: 1fr; gap: 1.5rem; }
+  .acceso-texto h2, .acceso-texto p { max-width: none; }
+  .formulario-registro { max-width: none; padding: 1.4rem; }
+}
+
+.saltar { position: absolute; left: -9999px; }
+.saltar:focus { left: 1rem; top: 1rem; z-index: 200; padding: 1rem; background: white; }
+.nota { font-size: .9rem; }
+.enlace { display: inline-block; margin: .8rem; }
+.dos-columnas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem; align-items: center; }
+.dos-columnas > * { min-width: 0; }
+.video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+@media (max-width: 600px) {
+  .barra { padding: .6rem 0; }
+  .marca { font-size: 1.2rem; }
+  .marca img { width: 30px; }
+  .hamburguesa { display: inline-flex; }
+  .navegacion { position: absolute; top: 100%; left: 0; width: 100%; max-height: 70vh; overflow-y: auto; padding: .5rem 4%; background: white; border-bottom: 1px solid #dfcbb7; box-shadow: 0 8px 20px #59362220; }
+  .menu { flex-direction: column; align-items: stretch; gap: 0; }
+  .submenu { position: static; width: 100%; margin: 0; box-shadow: none; background: #fffaf3; }
+  section[id], main[id] { scroll-margin-top: 90px; }
+  .dos-columnas { grid-template-columns: 1fr; gap: 1.5rem; }
+  .enlace { margin-left: 0; }
+}
