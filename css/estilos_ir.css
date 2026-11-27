@@ -60,6 +60,12 @@ h2 { margin: 8px 0 16px; font-size: 30px; line-height: 1.25; }
 .campo label { display: block; margin-bottom: .4rem; }
 .campo input, .campo select { width: 100%; padding: .7rem .75rem; border: 1px solid #b8c4ca; border-radius: 6px; background: #ffffff; font: inherit; }
 .campo input:focus-visible, .campo select:focus-visible { outline: 3px solid #4787a5; outline-offset: 2px; }
+.campo input:user-valid,
+.campo select:user-valid { border-color: #2e8b57; background-color: #f4fbf7;}
+.campo input:user-invalid,
+.campo select:user-invalid { border-color: #c93b3b; background-color: #fdf4f4;}
+.campo input:user-invalid:focus-visible,
+.campo select:user-invalid:focus-visible { outline-color: #c93b3b;}
 .campo-check { display: flex; align-items: flex-start; gap: .6rem; margin: 1.4rem 0 1rem; }
 .campo-check input { width: 20px; height: 20px; margin: .2rem 0 0; flex-shrink: 0; }
 .etiqueta-campo { display: block; margin-bottom: .4rem;}
